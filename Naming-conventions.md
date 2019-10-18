@@ -1,3 +1,4 @@
+# Names
 We try to use the same naming convention as the Discord.js for names related to Discord, e.g:
 * Discord server = guild
 * Discord user = user
@@ -8,3 +9,9 @@ We try to use the same naming convention as the Discord.js for names related to 
 * Discord ids = (user|group|guild)Id
 
 Discotron can load "repositories" which contain a collection of "plugins" (to avoid mixing them with node *modules*)
+
+# Dashboard lazy loading
+Models for the Dashboard may load some data only when the are needed, e.g:
+`name`, `discordId`, `commandPrefix` are always loaded when the guild is created but `members`, `roles`, `channels` are only loaded as needed.
+
+Properties that are always loaded can be accessed like a normal property, e.g: `guild.name` but properties that are loaded as needed must be accessed using their getter which returns a promise, e.g: `guild.getMembers().then(/*...*/)`
