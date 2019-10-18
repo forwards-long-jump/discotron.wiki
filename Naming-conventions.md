@@ -11,7 +11,7 @@ We try to use the same naming convention as the Discord.js for names related to 
 Discotron can load "repositories" which contain a collection of "plugins" (to avoid mixing them with node *modules*)
 
 # Dashboard lazy loading
-Models for the Dashboard may load some data only when the are needed, e.g:
-`name`, `discordId`, `commandPrefix` are always loaded when the guild is created but `members`, `roles`, `channels` are only loaded as needed.
+Models for the dashboard may load some data only when they are needed, e.g:
+`name`, `discordId`, `commandPrefix` are always loaded when the guild is created but `members`, `roles`, `channels` are only loaded when they are accessed for the first time.
 
-Properties that are always loaded can be accessed like a normal property, e.g: `guild.name` but properties that are loaded as needed must be accessed using their getter which returns a promise, e.g: `guild.getMembers().then(/*...*/)`
+Properties that are always loaded can be accessed like a normal property, e.g: `guild.name` but properties loaded as needed must be accessed using their getter which returns a promise, e.g: `guild.getMembers().then(/*...*/)`
