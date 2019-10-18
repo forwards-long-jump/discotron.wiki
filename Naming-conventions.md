@@ -15,3 +15,7 @@ Models for the dashboard may load some data only when they are needed, e.g:
 `name`, `discordId`, `commandPrefix` are always loaded when the guild is created but `members`, `roles`, `channels` are only loaded when they are accessed for the first time.
 
 Properties that are always loaded can be accessed like a normal property, e.g: `guild.name` but properties loaded as needed must be accessed using their getter which returns a promise, e.g: `guild.getMembers().then(/*...*/)`
+
+# Misc
+* Private members are prefix by "_" and must not be accessed from outside the class
+* Use getter and setter inside the class itself when applicable
