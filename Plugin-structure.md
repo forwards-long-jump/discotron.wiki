@@ -14,7 +14,7 @@ What you're adding to Discotron isn't an individual plugin. Instead, you add a *
 
 If you don't know what git is, I suggest doing a lot more research before digging deeper into development!
 
-By adding a repository via its clone URL to Discotron, you effectively clone the repository and execute its code on the server. This implies that you **completely trust the code of the plugins you are loading**!
+By [adding a repository](https://github.com/forwards-long-jump/discotron/wiki/Dashboard#Plugins) via its clone URL to Discotron, you effectively clone the repository and execute its code on the server. This implies that you **completely trust the code of the plugins you are loading**!
 
 ## Location
 
@@ -57,7 +57,7 @@ module.exports.commands = [{
 
 For brevity, a lot of parameters are left out here. See below for a more complete overview.
 
-You can now push your changes to a remote git repository (e.g. upload on GitHub) and try cloning it in Discotron. TODO link to wiki/dashboard#plugins
+You can now push your changes to a remote git repository (e.g. upload on GitHub) and [try cloning it in Discotron](https://github.com/forwards-long-jump/discotron/wiki/Dashboard#Plugins).
 
 TODO image of plugin and bot command working
 
