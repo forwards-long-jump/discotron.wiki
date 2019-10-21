@@ -1,14 +1,14 @@
-# Names
+# Naming
 We try to use the same naming convention as the Discord.js for names related to Discord, e.g:
-* Discord server = guild
-* Discord user = user
-* Discord bot we are hosting = client
-* Discord username = username
-* Discord "tag" (e.g: #1234) = discriminator
-* Discord username (e.g: Username#1234) = tag
-* Discord ids = (user|group|guild)Id
+* Discord server = `guild`
+* Discord user = `user`
+* Discord bot we are hosting = `client`
+* Discord username = `username`
+* Discord "tag" (e.g: #1234) = `discriminator`
+* Discord full username (e.g: Username#1234) = `tag`
+* Discord ids = `(user|group|guild)Id`
 
-Discotron can load "repositories" which contain a collection of "plugins" (to avoid mixing them with node *modules*)
+Discotron can load "repositories" which contain a collection of "plugins" (to avoid mixing them with node's *modules*). [More info](https://github.com/forwards-long-jump/discotron/wiki/Plugin-structure)
 
 # Dashboard lazy loading
 Models for the dashboard may load some data only when they are needed, e.g:
@@ -18,4 +18,4 @@ Properties that are always loaded can be accessed like a normal property, e.g: `
 
 # Misc
 * Private members are prefix by "_" and must not be accessed from outside the class
-* Use getter and setter inside the class itself when applicable
+* Use getters and setters inside the class itself when applicable
