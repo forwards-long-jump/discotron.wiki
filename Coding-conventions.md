@@ -1,3 +1,6 @@
+# Code style
+We use eslint to validate the style of our code, check the `.eslintrc` file to see which rules we use. In general, try to match the code style of the rest of the code and you will be fine. When you make a pull request we automatically check your code style and you will be notified if you have to change it.
+
 # Naming
 We try to use the same naming convention as the Discord.js for names related to Discord, e.g:
 * Discord server = `guild`
