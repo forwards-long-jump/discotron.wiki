@@ -11,7 +11,7 @@ Execute the following commands in a terminal of your choice:
 
 ```
 git clone https://github.com/forwards-long-jump/discotron.git
-cd discotron/bot
+cd discotron
 npm install
 ```
 
@@ -44,7 +44,7 @@ In this case, you must specify the *absolute path* to both a private key file an
 Ensure your working directory is the `bot` folder. Run the following command to launch Discotron:
 
 ```
-node index.js
+npm start
 ```
 
 Does the output end with `Logged into Discord as Discotron#XXXX` or similar?
