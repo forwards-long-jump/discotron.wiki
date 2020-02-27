@@ -4,7 +4,7 @@ A **Discotron instance** is a set of **configuration files** which define the en
 
 By default, this is located inside of the `instance` folder in Discotron's root.
 
-If you ever with to reset the state of Discotron (a "fresh installation"), clear out this folder.
+If you ever wish to reset the state of Discotron (a "fresh installation"), clear out this folder.
 
 ## Contents
 
@@ -15,7 +15,7 @@ A Discotron instance contains the following files
 - dashboard.js
   - Client-side configuration (dashboard, client js)
 - discotron.db
-  - Server-side SQLite database storage (plugin information, persistent caches). This file is created from `bot/database/discotron-template.db`.
+  - Server-side SQLite database storage (plugin information, persistent caches). This file is created by SQLite on startup and populated via [database migrations](https://github.com/forwards-long-jump/discotron/wiki/Database-migrations).
 - repositories
   - Folder containing all plugins, each folder is its own Git repository
   - Deleting a repository folder does not fully remove the plugins, as they are also stored in the database. Remove using the dashboard instead
