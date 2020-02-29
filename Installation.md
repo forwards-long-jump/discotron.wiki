@@ -9,11 +9,15 @@ Install the following software on your computer before proceeding:
 
 Execute the following commands in a terminal of your choice:
 
-```
+```bash
 git clone https://github.com/forwards-long-jump/discotron.git
 cd discotron
-npm install
+
+# If you want to contribute to Discotron, remove --only=prod
+npm install --only=prod
+
 ```
+
 
 The installation script should run after npm has finished. This is required to be run in order to create the [configuration files](https://github.com/forwards-long-jump/discotron/wiki/Configuration-files) needed by Discotron. It includes information like the Discord API key.
 
