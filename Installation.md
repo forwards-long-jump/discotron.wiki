@@ -26,7 +26,7 @@ Give it a name, and if you like a description and icon.
 
 Now visit the General Information settings tab and specify the info to the installation script:
 
-[[https://github.com/forwards-long-jump/discotron/blob/develop/docs/wiki/installation_generalinfo.png|alt=installation_generalinfo]]
+![installation_generalinfo](images/installation_generalinfo.png)
 
 Next, you must specify the IP address or domain name (including the http(s) protocol!) to access the dashboard from. Discotron is to be configured from the dashboard, so depending on who you'd like to be able to access the dashboard, this may be a public facing IP address, or `http://localhost` as the default value. If you are hosting it for yourself, http is enough. But if you intend on making the dashboard accessible externally, specify https:// as the protocol instead.
 
@@ -34,11 +34,11 @@ You may not specify a port, as the port is automatically set to `47131` by the i
 
 Next, switch to the OAuth2 tab. You will be prompted to copy a URL from the command-line into the redirects URL list at the top. This URL has to be kept up-to-date with the corresponding configuration value specified earlier. Tick the "identify" and "guilds" checkboxes and copy the generated OAuth2 URL at the bottom into the command-line:
 
-[[https://github.com/forwards-long-jump/discotron/blob/develop/docs/wiki/installation_oauth2.png|alt=installation_oauth2]]
+![installation_oauth2](images/installation_oauth2.png)
 
 Finally, visit the Bot tab and create a bot if you haven't already. Give it a username and icon if you wish. Copy its token into the command-line:
 
-[[https://github.com/forwards-long-jump/discotron/blob/develop/docs/wiki/installation_bot.png|alt=installation_bot]]
+![installation_bot](images/installation_bot.png)
 
 Finally, if you are interested in making your dashboard accessible externally (i.e. not using localhost), it is strongly recommended to use HTTPS to ensure an encrypted data transfer.
 In this case, you must specify the *absolute path* to both a private key file and a certificate chain file. You can get a free certificate from [LetsEncrypt](https://letsencrypt.org/).
